@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : t_flipflop
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 13:02:37 2026
+****************************************
+
+Number of ports:                            6
+Number of nets:                             9
+Number of cells:                            4
+Number of combinational cells:              3
+Number of sequential cells:                 1
+Number of macros/black boxes:               0
+Number of buf/inv:                          1
+Number of references:                       6
+
+Combinational area:                      1.15
+Buf/Inv area:                            0.18
+Noncombinational area:                   1.29
+Macro/Black Box area:                    0.00
+
+Total cell area:                         2.44
+1

@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : dff
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 11:38:57 2026
+****************************************
+
+Number of ports:                            5
+Number of nets:                             6
+Number of cells:                            2
+Number of combinational cells:              1
+Number of sequential cells:                 1
+Number of macros/black boxes:               0
+Number of buf/inv:                          0
+Number of references:                       4
+
+Combinational area:                      0.49
+Buf/Inv area:                            0.00
+Noncombinational area:                   1.11
+Macro/Black Box area:                    0.00
+
+Total cell area:                         1.60
+1

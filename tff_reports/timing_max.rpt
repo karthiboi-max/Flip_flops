@@ -1,0 +1,43 @@
+Warning: Scenario BEST is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : t_flipflop
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 13:02:38 2026
+****************************************
+
+  Startpoint: q_reg (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: q (output port clocked by clk)
+  Mode: WORST
+  Corner: WORST
+  Scenario: WORST
+  Path Group: **reg2out_default**
+  Path Type: max
+
+  Point                                            Incr       Path  
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                            0.000      0.000
+  clock network delay (propagated)                 0.000      0.000
+
+  q_reg/CK (SAEDLVT14_FSDPRBQ_V2_0P5)              0.000      0.000 r
+  q_reg/Q (SAEDLVT14_FSDPRBQ_V2_0P5)               0.190      0.190 f
+  q (out)                                          0.001      0.191 f
+  data arrival time                                           0.191
+
+  clock clk (rise edge)                           10.000     10.000
+  clock network delay (propagated)                 0.000     10.000
+  clock uncertainty                               -0.200      9.800
+  output external delay                           -2.000      7.800
+  data required time                                          7.800
+  --------------------------------------------------------------------------
+  data required time                                          7.800
+  data arrival time                                          -0.191
+  --------------------------------------------------------------------------
+  slack (MET)                                                 7.609
+
+
+1

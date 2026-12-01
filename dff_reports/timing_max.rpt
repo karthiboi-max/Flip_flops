@@ -1,0 +1,13 @@
+Warning: Scenario BEST is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : dff
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 11:38:57 2026
+****************************************
+No paths.
+1
